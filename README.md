@@ -1,0 +1,2 @@
+# talamudatala
+tes magang talamuda
